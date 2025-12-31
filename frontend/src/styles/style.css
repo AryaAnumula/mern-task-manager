@@ -1,0 +1,257 @@
+/* ============================================
+   GLOBAL ELEMENTS + ICON FIX
+============================================ */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f4f4f4;
+}
+
+svg {
+  max-width: 22px;
+  max-height: 22px;
+}
+
+/* ============================================
+   AUTH PAGES (Login + Register)
+============================================ */
+.auth-page {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: #eef1f6;
+}
+
+.auth-box {
+  background: white;
+  padding: 28px;
+  width: 360px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.08);
+}
+
+.auth-box h1 {
+  text-align: center;
+  margin-bottom: 5px;
+}
+
+.subtitle {
+  text-align: center;
+  font-size: 14px;
+  margin-bottom: 20px;
+  color: #555;
+}
+
+.auth-box form {
+  display: flex;
+  flex-direction: column;
+}
+
+.auth-box label {
+  margin-top: 12px;
+  margin-bottom: 5px;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.auth-box input {
+  padding: 9px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+.auth-box button {
+  margin-top: 18px;
+  padding: 10px;
+  border: none;
+  background: #4a6cf7;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.auth-box button:disabled {
+  background: #9bb0ff;
+}
+
+.footer-text {
+  text-align: center;
+  margin-top: 15px;
+  font-size: 14px;
+}
+
+/* ============================================
+   DASHBOARD
+============================================ */
+.dashboard-page {
+  padding: 20px;
+  background: #f4f4f4;
+  min-height: 100vh;
+}
+
+/* Header */
+.dash-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: white;
+  padding: 14px 20px;
+  border-radius: 8px;
+  margin-bottom: 25px;
+  box-shadow: 0 0 6px rgba(0,0,0,0.06);
+}
+
+.header-right {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logout-btn {
+  padding: 6px 14px;
+  background: #d9534f;
+  border: none;
+  border-radius: 5px;
+  color: white;
+  cursor: pointer;
+}
+
+/* Stats */
+.stats-box {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.stat {
+  background: white;
+  padding: 15px;
+  border-radius: 8px;
+  width: 120px;
+  text-align: center;
+  box-shadow: 0 0 5px rgba(0,0,0,0.05);
+}
+
+/* Create Task */
+.task-form-box,
+.task-list-box {
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+  margin-bottom: 25px;
+  box-shadow: 0 0 5px rgba(0,0,0,0.05);
+}
+
+.task-form {
+  display: flex;
+  flex-direction: column;
+}
+
+.task-form label {
+  margin-top: 10px;
+  font-weight: bold;
+}
+
+.task-form input,
+.task-form textarea {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+.task-form button {
+  margin-top: 15px;
+  padding: 10px;
+  background: #4a6cf7;
+  border: none;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+/* Task List */
+.task-list {
+  margin-top: 10px;
+}
+
+.loading-text,
+.empty-text {
+  padding: 10px;
+  color: #666;
+}
+
+/* ============================================
+   TASK ITEM
+============================================ */
+.task-card {
+  background: white;
+  padding: 15px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  margin-bottom: 12px;
+}
+
+.task-card.task-done {
+  background: #e9ffe9;
+  border-color: #9ad89a;
+}
+
+.task-title {
+  margin: 0;
+  font-size: 17px;
+  font-weight: bold;
+}
+
+.task-title.line-through {
+  text-decoration: line-through;
+  color: #777;
+}
+
+.task-desc {
+  margin: 6px 0;
+  color: #555;
+}
+
+.task-status {
+  font-size: 13px;
+  margin-bottom: 10px;
+  color: #666;
+}
+
+/* Edit mode */
+.task-input {
+  padding: 7px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  width: 100%;
+  margin-bottom: 10px;
+}
+
+.task-actions {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-top: 10px;
+}
+
+button.btn-toggle,
+button.btn-edit,
+button.btn-delete,
+button.btn-save,
+button.btn-cancel {
+  border: none;
+  padding: 6px 12px;
+  border-radius: 6px;
+  color: white;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+/* Button colors */
+.btn-toggle { background: #4a6cf7; }
+.btn-edit   { background: #e5a63a; }
+.btn-delete { background: #d9534f; }
+.btn-save   { background: #2ab27b; }
+.btn-cancel { background: #777; }
